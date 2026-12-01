@@ -1191,3 +1191,30 @@ h1, h2{text-wrap:balance;}
   .sm-icons{grid-template-columns:repeat(2, minmax(0, 1fr)); padding:24px 16px;}
   .sm-icons figcaption{overflow-wrap:anywhere;}
 }
+
+  /* ---------- post: imagens, tabela, destaque e chamada final ---------- */
+  .post-cover{margin:0 0 40px;max-width:680px}
+  .post-cover img,.post-body figure img{display:block;max-width:100%;height:auto}
+  .post-body figure{margin:36px 0}
+  .post-body ul{margin:0 0 24px;padding-left:22px}
+  .post-body ul li{margin-bottom:12px}
+  .post-body ul li::marker{color:var(--forest)}
+  .post-body strong{color:var(--forest)}
+  .post-body a{color:var(--forest);text-decoration-color:var(--signal);text-decoration-thickness:2px;text-underline-offset:3px}
+  .post-table{overflow-x:auto;margin:8px 0 32px;-webkit-overflow-scrolling:touch}
+  .post-table table{width:100%;min-width:560px;border-collapse:collapse;font-size:16px;line-height:1.5}
+  .post-table th,.post-table td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}
+  .post-table th{font-family:var(--sans);color:var(--forest);background:var(--paper-dim)}
+  .post-table td:first-child{font-family:var(--sans);font-weight:700;color:var(--forest);width:22%}
+  .post-body blockquote{margin:40px 0;padding:6px 0 6px 20px;border-left:6px solid var(--signal);font-family:var(--sans);font-weight:900;font-size:clamp(22px,3vw,28px);line-height:1.2;color:var(--forest)}
+  .post-cta{margin:40px 0 0;padding:24px;background:var(--forest);color:#fff;font-family:var(--sans);font-size:17px}
+  .post-cta p{margin:0}
+  .post-cta a{color:var(--signal);font-weight:700;text-decoration-color:var(--signal)}
+  @media (max-width:640px){
+    .post-table table{min-width:0}
+    .post-table thead{display:none}
+    .post-table tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
+    .post-table td{display:block;padding:4px 0;border:0;width:auto}
+    .post-table td:first-child{width:auto;font-size:17px;margin-bottom:6px}
+    .post-table td[data-label]::before{content:attr(data-label);display:block;font-family:var(--sans);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-light);margin-top:6px}
+  }
