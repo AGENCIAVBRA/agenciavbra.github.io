@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sua marca evolui ou só envelhece? Paper Planejamento 2027 da VBRA">
 <meta property="og:description" content="O método da VBRA aplicado ao planejamento do próximo ano, com perguntas para a sua equipe e três templates para usar ainda em dezembro.">
-<meta property="og:image" content="https://agenciavbra.com.br/planejamento-2027/paper-capa.jpg">
+<meta property="og:image" content="https://agenciavbra.com.br/planejamento-2027/paper-mesa.jpg">
 <meta property="og:url" content="https://agenciavbra.com.br/planejamento-2027/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,12 +27,11 @@
   .lp-sec h2{font-size:clamp(30px,4.2vw,50px); line-height:1.04; letter-spacing:-0.02em;}
 
   /* o que tem dentro */
-  .lp-inside{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:72px; align-items:center;}
-  .lp-cover{position:relative; margin:0 24px 24px 0;}
-  .lp-cover::before,.lp-cover::after{content:""; position:absolute; inset:0; background:var(--paper-dim); border:1px solid var(--line);}
-  .lp-cover::before{transform:translate(24px,24px);}
-  .lp-cover::after{transform:translate(12px,12px); background:#fff;}
-  .lp-cover img{position:relative; z-index:1; width:100%; height:auto; box-shadow:0 18px 40px rgba(32,43,82,.18);}
+  .lp-photo{margin:0 0 72px;}
+  .lp-photo img{width:100%;height:auto;display:block;}
+  .lp-inside{display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:72px; align-items:start;}
+  .lp-inside .lp-list{margin:0;}
+  .lp-inside-btn{margin-top:32px;}
   .lp-list{list-style:none; margin:32px 0 36px; padding:0; border-top:1px solid var(--line);}
   .lp-list li{padding:18px 0; border-bottom:1px solid var(--line); display:grid; grid-template-columns:44px minmax(0,1fr); gap:8px;}
   .lp-list .n{font-family:var(--sans); font-weight:700; font-size:14px; color:var(--orange); padding-top:3px;}
@@ -82,7 +81,9 @@
   @media (max-width:860px){
     .lp-sec{padding:64px 0;}
     .lp-inside,.lp-form-grid{grid-template-columns:minmax(0,1fr); gap:48px;}
-    .lp-cover{max-width:460px;}
+    .lp-photo{margin:0 -20px 40px;}
+    .lp-inside-btn{display:none;}
+    .lp-inside-sec{padding-top:0;}
     .lp-signs-grid{grid-template-columns:minmax(0,1fr);}
     .lp-signs-grid div,.lp-signs-grid div + div{padding:22px 0; border-left:0; border-bottom:1px solid var(--line-on-forest);}
     .lp-form{grid-template-columns:minmax(0,1fr); padding:28px 20px; gap:18px;}
@@ -129,14 +130,17 @@
     <div class="hero-shape" aria-hidden="true"><span class="hs-circle"></span><span class="hs-dot"></span></div>
   </section>
 
-  <section class="lp-sec">
-    <div class="wrap lp-inside">
-      <div class="lp-cover">
-        <img src="paper-capa.webp" alt="Capa do paper da VBRA: Sua marca evolui ou só envelhece? Planejamento 2027" width="1200" height="849" loading="lazy">
-      </div>
-      <div>
-        <span class="lp-tag">O que você encontra no paper</span>
-        <h2>Um plano para decidir, não para preencher.</h2>
+  <section class="lp-sec lp-inside-sec">
+    <div class="wrap">
+      <figure class="lp-photo">
+        <img src="paper-mesa.webp" alt="Mesa de trabalho com a capa do paper Planejamento 2027 da VBRA na tela do computador, livros de Estratégia, Criação, Experiência e Comunicação e uma caneca da VBRA" width="1600" height="900">
+      </figure>
+      <div class="lp-inside">
+        <div>
+          <span class="lp-tag">O que você encontra no paper</span>
+          <h2>Um plano para decidir, não para preencher.</h2>
+          <a href="#baixar" class="btn lp-inside-btn">Quero o paper</a>
+        </div>
         <ul class="lp-list">
           <li><span class="n">.01</span><span><strong>O ano pede escolhas:</strong> os três sinais de que o seu plano virou lista de tarefas.</span></li>
           <li><span class="n">.02</span><span><strong>Duas perguntas antes do plano:</strong> sua marca gera valor? Sua marca evolui?</span></li>
@@ -145,7 +149,6 @@
           <li><span class="n">.05</span><span><strong>Um plano que evolui:</strong> os três ritmos de revisão, do ano ao mês.</span></li>
           <li><span class="n">.06</span><span><strong>Três templates:</strong> canvas de marca 2027, checklist das cinco perguntas e calendário trimestral de comunicação.</span></li>
         </ul>
-        <a href="#baixar" class="btn">Quero o paper</a>
       </div>
     </div>
   </section>
