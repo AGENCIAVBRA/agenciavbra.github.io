@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paper Planejamento 2027: sua marca evolui ou só envelhece? | VBRA</title>
+<meta name="description" content="Paper gratuito da VBRA: o método de branding aplicado ao planejamento de 2027, com perguntas para a sua equipe e três templates para usar ainda em dezembro.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sua marca evolui ou só envelhece? Paper Planejamento 2027 da VBRA">
+<meta property="og:description" content="O método da VBRA aplicado ao planejamento do próximo ano, com perguntas para a sua equipe e três templates para usar ainda em dezembro.">
+<meta property="og:image" content="https://agenciavbra.com.br/planejamento-2027/paper-capa.jpg">
+<meta property="og:url" content="https://agenciavbra.com.br/planejamento-2027/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/brand/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/brand/vbra-selo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/brand/vbra-selo-180.png">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  .lp-hero h1{font-size:clamp(44px,7vw,88px); line-height:.98; letter-spacing:-0.03em;}
+  .lp-hero h1 em{font-style:normal; color:var(--signal);}
+  .lp-hero .hero-lead{max-width:500px;}
+
+  .lp-sec{padding:96px 0;}
+  .lp-tag{display:block; font-family:var(--sans); font-weight:500; font-size:14px; letter-spacing:0.08em; text-transform:uppercase; color:var(--orange); margin-bottom:16px;}
+  .lp-sec h2{font-size:clamp(30px,4.2vw,50px); line-height:1.04; letter-spacing:-0.02em;}
+
+  /* o que tem dentro */
+  .lp-inside{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:72px; align-items:center;}
+  .lp-cover{position:relative; margin:0 24px 24px 0;}
+  .lp-cover::before,.lp-cover::after{content:""; position:absolute; inset:0; background:var(--paper-dim); border:1px solid var(--line);}
+  .lp-cover::before{transform:translate(24px,24px);}
+  .lp-cover::after{transform:translate(12px,12px); background:#fff;}
+  .lp-cover img{position:relative; z-index:1; width:100%; height:auto; box-shadow:0 18px 40px rgba(32,43,82,.18);}
+  .lp-list{list-style:none; margin:32px 0 36px; padding:0; border-top:1px solid var(--line);}
+  .lp-list li{padding:18px 0; border-bottom:1px solid var(--line); display:grid; grid-template-columns:44px minmax(0,1fr); gap:8px;}
+  .lp-list .n{font-family:var(--sans); font-weight:700; font-size:14px; color:var(--orange); padding-top:3px;}
+  .lp-list strong{font-family:var(--sans); color:var(--forest);}
+
+  /* sinais */
+  .lp-signs{background:var(--forest); color:var(--paper);}
+  .lp-signs h2{color:var(--paper); max-width:760px;}
+  .lp-signs h2 em{font-style:normal; color:var(--signal);}
+  .lp-signs .lp-tag{color:var(--signal);}
+  .lp-signs-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; margin-top:48px; border-top:1px solid var(--line-on-forest);}
+  .lp-signs-grid div{padding:28px 28px 8px 0; font-size:18px; line-height:1.5; color:rgba(255,255,255,.9);}
+  .lp-signs-grid div + div{padding-left:28px; border-left:1px solid var(--line-on-forest);}
+  .lp-signs-grid b{display:block; font-family:var(--sans); color:var(--signal); font-size:14px; margin-bottom:10px;}
+  .lp-quote{margin:48px 0 0; font-family:var(--sans); font-weight:700; font-size:clamp(20px,2.4vw,26px); color:var(--paper); max-width:720px; line-height:1.3;}
+
+  /* formulário */
+  .lp-form-grid{display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:72px; align-items:start;}
+  .lp-form-intro p{font-size:18px; margin:24px 0 0; max-width:460px;}
+  .lp-for{margin-top:32px; padding-top:24px; border-top:1px solid var(--line); font-size:16px; color:var(--ink-light); max-width:460px;}
+  .lp-for b{display:block; font-family:var(--sans); color:var(--forest); font-size:14px; letter-spacing:.06em; text-transform:uppercase; margin-bottom:8px;}
+  .lp-form{background:var(--paper-dim); padding:40px; display:grid; grid-template-columns:1fr 1fr; gap:20px 20px;}
+  .lp-field{display:flex; flex-direction:column; gap:8px;}
+  .lp-field.full{grid-column:1 / -1;}
+  .lp-field label{font-family:var(--sans); font-weight:500; font-size:14px; color:var(--forest);}
+  .lp-field input,.lp-field select{font:16px var(--serif); color:var(--ink); background:#fff; border:1px solid rgba(69,75,84,.28); border-radius:0; padding:12px 14px; width:100%; min-height:48px; -webkit-appearance:none; appearance:none;}
+  .lp-field select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23202B52' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 14px center; padding-right:38px;}
+  .lp-field input:focus,.lp-field select:focus{outline:2px solid var(--forest); outline-offset:0; border-color:var(--forest);}
+  .lp-check{grid-column:1 / -1; display:flex; gap:12px; align-items:flex-start; font-size:15px; line-height:1.45;}
+  .lp-check input{width:20px; height:20px; margin:1px 0 0; accent-color:var(--forest); flex:none;}
+  .lp-form .btn{grid-column:1 / -1; font-size:16px; padding:16px 22px; text-align:center; cursor:pointer;}
+  .lp-form .btn[disabled]{opacity:.6; cursor:wait;}
+  .lp-legal{grid-column:1 / -1; margin:0; font-size:13px; line-height:1.5; color:var(--ink-light);}
+  .lp-err{grid-column:1 / -1; margin:0; font-family:var(--sans); font-size:14px; color:#B3361A;}
+  .lp-honey{position:absolute; left:-9999px;}
+  .lp-done{background:var(--forest); color:var(--paper); padding:48px 40px;}
+  .lp-done h3{color:var(--signal); font-size:clamp(26px,3vw,34px); line-height:1.1; margin-bottom:16px;}
+  .lp-done p{margin:0 0 28px; color:rgba(255,255,255,.9);}
+  .lp-done .btn-ghost{margin-left:12px;}
+
+  /* fechamento */
+  .lp-end{background:var(--signal); padding:72px 0;}
+  .lp-end-row{display:flex; justify-content:space-between; align-items:center; gap:32px; flex-wrap:wrap;}
+  .lp-end h2{font-size:clamp(28px,4vw,46px); line-height:1.05; letter-spacing:-0.02em;}
+  .lp-end p{margin:10px 0 0; color:var(--forest); font-size:18px;}
+
+  @media (max-width:860px){
+    .lp-sec{padding:64px 0;}
+    .lp-inside,.lp-form-grid{grid-template-columns:minmax(0,1fr); gap:48px;}
+    .lp-cover{max-width:460px;}
+    .lp-signs-grid{grid-template-columns:minmax(0,1fr);}
+    .lp-signs-grid div,.lp-signs-grid div + div{padding:22px 0; border-left:0; border-bottom:1px solid var(--line-on-forest);}
+    .lp-form{grid-template-columns:minmax(0,1fr); padding:28px 20px; gap:18px;}
+    .lp-done{padding:36px 24px;}
+    .lp-done .btn{display:block; text-align:center;}
+    .lp-done .btn-ghost{margin:12px 0 0;}
+    .lp-end .btn{width:100%; text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="../index.html" class="logo"><img src="../assets/brand/vbra-logo-negativo.svg" alt="agência VBRA, página inicial" width="125" height="48"></a>
+    <nav class="links" id="navLinks">
+      <a href="../servicos.html">Serviços</a>
+      <a href="../cases.html">Cases</a>
+      <a href="../blog/">Blog</a>
+      <a href="../index.html#contato" class="btn btn-signal">Fale com a gente</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero lp-hero">
+    <div class="wrap">
+      <div class="hero-content">
+        <span class="hero-tag">Paper · Planejamento 2027</span>
+        <h1>Sua marca evolui ou só <em>envelhece?</em></h1>
+        <p class="hero-lead">O método da VBRA aplicado ao planejamento do próximo ano, com perguntas para a sua equipe e três templates para usar ainda em dezembro.</p>
+        <a href="#baixar" class="btn btn-signal">Baixar o paper</a>
+        <div class="hero-meta">
+          <span>20 páginas</span>
+          <span>3 templates</span>
+          <span>Gratuito</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-shape" aria-hidden="true"><span class="hs-circle"></span><span class="hs-dot"></span></div>
+  </section>
+
+  <section class="lp-sec">
+    <div class="wrap lp-inside">
+      <div class="lp-cover">
+        <img src="paper-capa.webp" alt="Capa do paper da VBRA: Sua marca evolui ou só envelhece? Planejamento 2027" width="1200" height="849" loading="lazy">
+      </div>
+      <div>
+        <span class="lp-tag">O que você encontra no paper</span>
+        <h2>Um plano para decidir, não para preencher.</h2>
+        <ul class="lp-list">
+          <li><span class="n">.01</span><span><strong>O ano pede escolhas:</strong> os três sinais de que o seu plano virou lista de tarefas.</span></li>
+          <li><span class="n">.02</span><span><strong>Duas perguntas antes do plano:</strong> sua marca gera valor? Sua marca evolui?</span></li>
+          <li><span class="n">.03</span><span><strong>O método aplicado ao planejamento:</strong> estratégia, criação, experiência e comunicação, com uma pergunta para a sua equipe em cada etapa.</span></li>
+          <li><span class="n">.04</span><span><strong>Branding com inteligência:</strong> onde a IA acelera e onde o critério humano decide.</span></li>
+          <li><span class="n">.05</span><span><strong>Um plano que evolui:</strong> os três ritmos de revisão, do ano ao mês.</span></li>
+          <li><span class="n">.06</span><span><strong>Três templates:</strong> canvas de marca 2027, checklist das cinco perguntas e calendário trimestral de comunicação.</span></li>
+        </ul>
+        <a href="#baixar" class="btn">Quero o paper</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-signs">
+    <div class="wrap">
+      <span class="lp-tag">Antes de começar</span>
+      <h2>Você está planejando ações ou <em>decisões?</em></h2>
+      <div class="lp-signs-grid">
+        <div><b>01</b>Cada área tem a sua prioridade, e nenhuma conversa com a outra.</div>
+        <div><b>02</b>A comunicação muda de tom a cada campanha.</div>
+        <div><b>03</b>Ninguém consegue dizer, em uma frase, o que a marca quer conquistar no ano.</div>
+      </div>
+      <p class="lp-quote">Planejar é escolher. E escolher é, principalmente, decidir o que não fazer.</p>
+    </div>
+  </section>
+
+  <section class="lp-sec" id="baixar">
+    <div class="wrap lp-form-grid">
+      <div class="lp-form-intro">
+        <span class="lp-tag">Acesso gratuito</span>
+        <h2>Planejar não é prever o ano. É decidir o que a sua marca vai fazer com ele.</h2>
+        <p>Preencha os dados e baixe o paper na hora. É o mesmo raciocínio que a VBRA usa nos projetos de marca, organizado para a sua equipe aplicar sozinha.</p>
+        <div class="lp-for">
+          <b>Para quem é</b>
+          Empresas em crescimento que precisam planejar 2027 sem ter uma área de estratégia: instituições de ensino, clínicas, empresas de tecnologia, marcas de serviço e de produto.
+        </div>
+      </div>
+
+      <div id="lpBox">
+        <form class="lp-form" id="lpForm" novalidate>
+          <input type="hidden" name="_subject" value="VBRA · Novo download do paper Planejamento 2027">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" class="lp-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="lp-field">
+            <label for="f-nome">Nome*</label>
+            <input id="f-nome" name="Nome" type="text" autocomplete="name" required>
+          </div>
+          <div class="lp-field">
+            <label for="f-email">E-mail*</label>
+            <input id="f-email" name="E-mail" type="email" autocomplete="email" required>
+          </div>
+          <div class="lp-field">
+            <label for="f-tel">Telefone*</label>
+            <input id="f-tel" name="Telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000" required>
+          </div>
+          <div class="lp-field">
+            <label for="f-empresa">Empresa*</label>
+            <input id="f-empresa" name="Empresa" type="text" autocomplete="organization" required>
+          </div>
+          <div class="lp-field">
+            <label for="f-cargo">Cargo atual*</label>
+            <select id="f-cargo" name="Cargo" required>
+              <option value="">Selecione</option>
+              <option>Sócio(a) / Fundador(a)</option>
+              <option>CEO / Presidente</option>
+              <option>Diretor(a)</option>
+              <option>Gerente</option>
+              <option>Coordenador(a)</option>
+              <option>Analista / Especialista</option>
+              <option>Consultor(a)</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="lp-field">
+            <label for="f-dep">Qual departamento atua?*</label>
+            <select id="f-dep" name="Departamento" required>
+              <option value="">Selecione</option>
+              <option>Presidência / Diretoria Executiva</option>
+              <option>Marketing e Comunicação</option>
+              <option>Branding / Estratégia de Marca</option>
+              <option>Vendas / Comercial</option>
+              <option>Produto / Inovação</option>
+              <option>Experiência do Cliente / CX</option>
+              <option>Recursos Humanos / Cultura e Endomarketing</option>
+              <option>Tecnologia / Digital / Transformação</option>
+              <option>Planejamento / Estratégia Corporativa</option>
+              <option>Outros</option>
+            </select>
+          </div>
+
+          <label class="lp-check"><input type="checkbox" name="Quer receber conteúdos" value="Sim"> Quero receber conteúdos da VBRA sobre branding e estratégia de marca.</label>
+          <p class="lp-err" id="lpErr" role="alert" hidden></p>
+          <button type="submit" class="btn" id="lpBtn">Baixar o paper</button>
+          <p class="lp-legal">Usamos seus dados para enviar o paper e, se você quiser, conteúdos da VBRA. Não compartilhamos com terceiros. Para remover seus dados, escreva para contato@agenciavbra.com.br.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-end">
+    <div class="wrap lp-end-row">
+      <div>
+        <h2>Marca que não evolui, envelhece.</h2>
+        <p>Quer aplicar o método na sua marca? Vamos conversar.</p>
+      </div>
+      <a class="btn" href="https://wa.me/5511963348378?text=Ol%C3%A1%21%20Baixei%20o%20paper%20Planejamento%202027%20da%20VBRA%20e%20quero%20conversar%20sobre%20a%20minha%20marca." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>© 2026 VBRA · Marcas Vibram</span>
+    <div class="foot-social">
+      <a href="https://wa.me/5511963348378?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20VBRA%20e%20quero%20conversar%20sobre%20a%20minha%20marca." target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/vbra.nding/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/company/74793772/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.youtube.com/channel/UCPzZGdqyEXsDhfYevZ8WyBw" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../interactions.js"></script>
+<script>
+(function(){
+  var PDF = 'VBRA-Paper-Planejamento-2027.pdf';
+  var form = document.getElementById('lpForm');
+  var err = document.getElementById('lpErr');
+  var btn = document.getElementById('lpBtn');
+  var tel = document.getElementById('f-tel');
+
+  tel.addEventListener('input', function(){
+    var d = tel.value.replace(/\D/g,'').slice(0,11);
+    if (d.length > 6) tel.value = '(' + d.slice(0,2) + ') ' + d.slice(2, d.length-4) + '-' + d.slice(-4);
+    else if (d.length > 2) tel.value = '(' + d.slice(0,2) + ') ' + d.slice(2);
+    else tel.value = d;
+  });
+
+  function esc(s){ return s.replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function done(nome){
+    var primeiro = esc((nome || '').trim().split(' ')[0]);
+    document.getElementById('lpBox').innerHTML =
+      '<div class="lp-done" tabindex="-1" id="lpDone">' +
+        '<h3>Pronto' + (primeiro ? ', ' + primeiro : '') + '. O paper é seu.</h3>' +
+        '<p>Se o download não começou sozinho, use o botão abaixo. Bom planejamento.</p>' +
+        '<a class="btn btn-signal" href="' + PDF + '" download>Baixar o paper (PDF)</a>' +
+        '<a class="btn btn-ghost" href="../cases.html">Ver o método nos cases</a>' +
+      '</div>';
+    document.getElementById('lpDone').focus();
+    var a = document.createElement('a');
+    a.href = PDF; a.download = ''; document.body.appendChild(a); a.click(); a.remove();
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    err.hidden = true;
+    var falta = Array.prototype.filter.call(form.querySelectorAll('[required]'), function(f){ return !f.value.trim(); });
+    var email = document.getElementById('f-email');
+    if (falta.length){ err.textContent = 'Preencha todos os campos com *.'; err.hidden = false; falta[0].focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){ err.textContent = 'Confira o e-mail.'; err.hidden = false; email.focus(); return; }
+    if (tel.value.replace(/\D/g,'').length < 10){ err.textContent = 'Confira o telefone, com DDD.'; err.hidden = false; tel.focus(); return; }
+
+    btn.disabled = true; btn.textContent = 'Enviando…';
+    var nome = document.getElementById('f-nome').value;
+    fetch('https://formsubmit.co/ajax/contato@agenciavbra.com.br', {
+      method:'POST', headers:{'Accept':'application/json'}, body:new FormData(form)
+    }).catch(function(){}).then(function(){ done(nome); });
+  });
+})();
+</script>
+
+</body>
+</html>
