@@ -763,10 +763,10 @@
   .post-sign{font-style:italic; color:var(--ink-light);}
 
   @media (max-width: 860px){
-    .hero{padding:64px 0 calc(var(--d) * 0.72 + 24px); --d:260px;}
+    .hero{padding:64px 0 104px; --d:300px;}
     .hero-content{max-width:none;}
-    .hs-circle{top:auto; bottom:calc(var(--d) * -0.3); transform:none;}
-    .hs-dot{bottom:calc(var(--d) * 0.08);}
+    .hs-circle{top:auto; bottom:-252px; right:-40px; transform:none;}
+    .hs-dot{width:40px; height:40px; bottom:14px; right:250px;}
     .hero-lead{font-size:18px;}
     .manifesto{padding:56px 0;}
     .section-head{flex-direction:column; gap:12px;}
